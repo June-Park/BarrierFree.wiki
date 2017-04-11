@@ -1,0 +1,36 @@
+
+login check(id, pw)
+{
+  begin
+        open connection;
+        set request -> POST;
+        get php result;
+        return result;
+  exception
+        when url exception
+              print error;
+        when other exception
+              print error;
+  end
+}
+
+do login()
+{
+  begin
+        rst = login check(id, pw);
+  exception
+        when Inturrupt exception
+              print error;
+        when other exception
+              print error;
+  end
+
+  if(rst)
+  {
+    session -> T
+  }
+  else
+  {
+    session -> F
+  }
+}
