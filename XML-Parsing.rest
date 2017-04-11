@@ -1,0 +1,28 @@
+set data()
+{
+  begin
+        open url connection;
+        XmlPullParser(xml);
+
+        if(START TAG){
+                add start tag}
+        else if(TEXT){
+                dataset <- content;
+        }
+        else if(END TAG){
+                next;
+        }
+  exception
+        when url exception
+                print error;
+        when Io exception
+                print error;
+        when other exception;
+                print error;
+  end
+}
+
+get data()
+{
+  return dataset;
+}
