@@ -1,0 +1,17 @@
+check session();
+
+write()
+{
+  if(session)
+  {
+        db.insert(input dataset);
+  }
+}
+
+case search of
+{
+  name : start namefilter view;
+  area : start areafilter view;
+  loca : start locafilter view;
+  facilities : start facilities view;
+}
