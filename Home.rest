@@ -1,0 +1,7 @@
+case start of
+{
+  signin : start signin view;
+  signup : start signup view;
+  findinfo : start findinfo view;
+  guestmode : start main view;
+}
